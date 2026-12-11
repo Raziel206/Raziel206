@@ -105,40 +105,10 @@
 <p align="center">
   <a href="https://github.com/Raziel206">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Raziel206&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Raziel206&show_icons=true&theme=default&hide_border=true" />
-      <img src="https://github-readme-stats.vercel.app/api?username=Raziel206&show_icons=true&theme=default&hide_border=true" width="48%" alt="GitHub Stats" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Raziel206&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=Raziel206&show_icons=true&theme=default&hide_border=true" />
+      <img src="https://github-stats-extended.vercel.app/api?username=Raziel206&show_icons=true&theme=default&hide_border=true" width="48%" alt="GitHub Stats" />
     </picture>
   </a>
   <a href="https://github.com/Raziel206">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Raziel206&theme=dark&hide_border=true&background=0D1117" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Raziel206&theme=default&hide_border=true" />
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=Raziel206&theme=default&hide_border=true" width="48%" alt="GitHub Streak" />
-    </picture>
-  </a>
-</p>
-
----
-
-## 💻 Most Used Languages
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Raziel206&layout=compact&theme=dark&hide_border=true&bg_color=0D1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Raziel206&layout=compact&theme=default&hide_border=true" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raziel206&layout=compact&theme=default&hide_border=true" style="max-width: 500px; width: 60%;" alt="Top Languages" />
-  </picture>
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution snake" src="output/github-contribution-grid-snake.svg" width="100%" style="max-width: 900px;" />
-  </picture>
-</p>
